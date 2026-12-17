@@ -83,3 +83,24 @@ Empty values (`""`) automatically hide that button until you add a link.
 GitHub Pages serves a **public, static** website, so the password gate and anti-copy measures add **friction** but are **not unbreakable** — anyone technical can still view the source. That's true of every live website.
 
 If you need stronger gating (a real server-side password, or keeping the source out of public view), host on **Netlify** or **Vercel** instead — both are free and support password-protected previews. The real, defensible value isn't the HTML anyway: it's the **CMS, booking system, and custom integrations** that live on a private backend (see `capabilities.html`).
+
+---
+
+## Project resources
+
+| Resource | Where |
+|---|---|
+| Source code | https://github.com/quentspats/boham |
+| Live site or app | Unknown: confirm with owner (published with GitHub Pages; see "Publish it" above for the URL pattern) |
+| Media, assets and documents | Private Google Drive folder (not linked here because this repo is public) |
+| Index of all projects | Kept in the owner's private hub repo |
+
+## Docs in this repo
+
+| File | Read it when |
+|---|---|
+| `STATUS.md` | Resuming work: current state and next steps |
+| `ROADMAP.md` | Deciding what to build next |
+| `ARCHITECTURE.md` | Changing how the project is structured |
+| `AGENTS.md` | You are an AI agent: the rules for working here |
+| `CLAUDE.md` | Claude-only additions to `AGENTS.md` |
